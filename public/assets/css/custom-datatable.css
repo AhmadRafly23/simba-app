@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+.dataTables_wrapper {
+  font-family: "Lato", sans-serif !important;
+  font-size: 14px !important;
+  color: #575952 !important;
+}
+
+.dataTables_wrapper div.dt-row {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+#employeeTable tbody td,
+#employeeTable thead tr {
+  text-align: center;
+  color: #575952;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+table.dataTable thead > tr > th.sorting_asc:before,
+table.dataTable thead > tr > th.sorting_desc:before,
+table.dataTable thead > tr > th.sorting:before {
+  margin-bottom: 2px;
+}
+
+table.dataTable thead > tr > th.sorting_asc:after,
+table.dataTable thead > tr > th.sorting_desc:after,
+table.dataTable thead > tr > th.sorting:after {
+  margin-top: 2px;
+}
+
+table.dataTable thead > tr > th.sorting {
+  text-align: center;
+  color: #575952;
+}
+
+div.dataTables_wrapper div.dataTables_paginate ul.pagination {
+  font-family: "Lato", sans-serif !important;
+  font-size: 14px !important;
+}
+
+div.dataTables_wrapper div.dataTables_paginate ul.pagination .page-link {
+  color: #575952 !important;
+}
+
+.form-select:focus,
+div.dataTables_wrapper div.dataTables_paginate ul.pagination .page-link:focus,
+.form-control:focus {
+  box-shadow: none !important;
+  border-color: gainsboro;
+}
+
+div.dataTables_wrapper
+  div.dataTables_paginate
+  ul.pagination
+  .active
+  > .page-link {
+  color: white !important;
+  background-color: #01a68e !important;
+  border-color: #01a68e !important;
+}
+
+div.dataTables_wrapper div.dataTables_filter input {
+  border-radius: 20px;
+  padding: 8px 16px;
+}
+
+table.dataTable td.dataTables_empty {
+  font-family: "Lato", sans-serif !important;
+  font-size: 14px !important;
+  color: #575952 !important;
+}
